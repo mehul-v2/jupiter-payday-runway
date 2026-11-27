@@ -4,472 +4,628 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0" />
   <title>Jupiter — Payday Runway Prototype</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <script type="text/javascript" src="https://gc.kes.v2.scr.kaspersky-labs.com/7EA5E9BB-55E1-4C31-9C21-4943DDFED2E4/main.js?attr=mVlw8uO7t5lykReRTbbXJmAOlUuQ4JbT8mCPsWQ2_Hrh_YtcnkzjQPAb53552eSsf_mIBgM8QsolJh1XAtckB24Zran91ovQeLhxBEJV5oaxUYn3sjhk80dyaa2jlkPmryMzuhp3W4CWGy1ID_mLOs4j6Ewq2SP6IrKuMI9qtjAVNg1TQRa1891dXkqps2sWSiLjXZyjxwB5mjKHAgN0gyypRvvANEs3o7c6WxbLJZGejiTK_eeZPuChqD_Ao1KFhY3efl_xNkyyjI1kHgdye-NYOzgxXv8jOjeGxqy1jvJ8TtTDzNR9h_zg6BpyQXkfy94YprgQFLFV7zWYp4GZfvOLEBcYefgjp5HQXEEB_jeaomcVdMUPrxiLOxuIj2irvDMTRETiF4qMvzeBncYpPVtTzhhRjU_bXQ9zrXGkuhzRMlIcktEbuKOn-LEP17ZEPKUx52vtDjJMvlTaHJI0Mf1Kzb_1M47Tgh3iThdPP2p4_EmfVTpflnwfIXeJCacpW-AbYiaxQzQJb3aXd_rG0F2QLlCd0VqnjA0axjK-2jUkoVxBwl1G7eGiIzexzlgzTMXa9S3hvPTF3bei-JPupcV7Ve7JgZRsT-W2ZaLB-nwIUvUKblp4rFmp6MdfZttlEyIo3Uv9-IvKPmu4nRHp6Qoh3wDYumosKLaYtawRwBfgQ3d6w-CPE8xSkym6JZR1khe71T25UdAbw04MWN_W4_l1B3_Y_2MJX2J80o32E2csF-YJwVI8s1RnUUwfbAk7ZWQEdyAWtM-PItmGjNtsHj7MYBdzfaXLuokn36JOPbDr5h-E_M-dVzOeK8yUsQjU6gO7c2HNEUioWHCtM4gIZz0xxd_6UI3SRDvSOAGuhbO7l2ibxOObRFbEfcCfjnCUIKZUA_nz9lbXBx-gWefRmAoh59CwswOkfLQRj0m8lTLVjiuBA4y6xwWp4h3ZcDOhUEKHS3Bm4e2iANVBb2gZqWnuIxhwLRWMWRuKgfz-XcS7eq1qEIhg6wPzyOu0uPzFwFDC8rxkwEtN7mIsbNTj7CZNwOWjLw4Ug7Tw0J8jW6BkodeMv1Mhp-GDTgeCVeJpRaFqj0GfDtd0MzwQYs8ukX4n4QHzA8rxYin9ARPer0srN3pwXaR_4xW7XrmphjuO1NyJoCHMjzm1H5k9Uziozp91AOYrJHg23EYsg-Q8ln5yUO7vAP-UngiM6RD7NThdUaN4S5S6EjcXozHwTuq5NIKJmD7gV6PwhVz_AW__YYJnfPkLL6U9TEsd3cCxg0JjTfuqB4NQzrtu4g4p6GchTkK65jN9vHlrUx-h5-HMfzZDuHys-T3D5Wsgp14-13mS_9vaJBIIX05O9M58uXNX0VzsVESlii6GPfuclD7CnGGwg7LHtTeYvR0Vio_3ODFm5kfgplovrxwc8QKiLPGl5Fj-LLKWweFZ67YGBWIfmi4Boh3dZk4Ef7NCdUfD1b_r-GPYIM2E0PL9DtC6iq2enCmmOer1hEG9Qq8NqK6ehUjW-b-8gSfQoXxd6O3w7-2wovUZpgl6f_3U1GJjaFPhuCEk7kXwnlNE2vWaNFjtJKAtji6ISB_w955OKY3lSqvXsPGYazFVkzYAZZBWj-7goSJRuoJ929K3F51pmMeDU5kpCsGofGFQtlMeBlKmwmeHnilWX75HeZU5XWj6wCszNH_Aik_XA_OhMN5hM3MssElz19QDvbnqGyYgojR2Vo4KvZf3N7l8SPMbVjoHzQKpoA" nonce="d6b864395f550d2fb57c25b4569bc891" charset="UTF-8"></script><script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          fontFamily: {
-            sans: ['"Plus Jakarta Sans"', '-apple-system', 'BlinkMacSystemFont', 'sans-serif'],
-          },
-          colors: {
-            jupiter: {
-              bg: '#FAF8F6',
-              card: '#FFFFFF',
-              coral: '#F26343',
-              coralDark: '#D94B2B',
-              coralSoft: '#FFF2EE',
-              coralBorder: '#FFD6CC',
-              ink: '#1A1826',
-              slate: '#5E5B6E',
-              muted: '#8E8B9E',
-              line: '#ECE8E1',
-              mint: '#0F9D58',
-              mintSoft: '#ECFDF5',
-              lav: '#6D28D9',
-              lavSoft: '#F5F3FF',
-              amberSoft: '#FFFBEB',
-            }
-          },
-          boxShadow: {
-            'jupiter': '0 10px 30px -5px rgba(26, 24, 38, 0.06), 0 2px 8px -2px rgba(26, 24, 38, 0.04)',
-            'jupiter-lg': '0 20px 50px -12px rgba(26, 24, 38, 0.12)',
-          }
-        }
+  <style>
+    :root {
+      --bg: #FAF8F6;
+      --outer-bg: #F2EFE9;
+      --card: #FFFFFF;
+      --coral: #F26343;
+      --coral-dark: #D94B2B;
+      --coral-soft: #FFF2EE;
+      --coral-border: #FFD6CC;
+      --ink: #1A1826;
+      --slate: #5E5B6E;
+      --muted: #8E8B9E;
+      --line: #ECE8E1;
+      --mint: #0F9D58;
+      --mint-soft: #ECFDF5;
+      --mint-border: #A7F3D0;
+      --lav: #6D28D9;
+      --lav-soft: #F5F3FF;
+      --lav-border: #DDD6FE;
+      --amber: #B45309;
+      --amber-soft: #FFFBEB;
+      --amber-border: #FDE68A;
+      --rose: #BE123C;
+      --rose-soft: #FFE4E6;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+      background-color: var(--outer-bg);
+      color: var(--ink);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-start;
+      line-height: 1.5;
+    }
+
+    @media (min-width: 768px) {
+      body { justify-content: center; padding: 32px 16px; }
+    }
+
+    .app-shell {
+      width: 100%;
+      min-height: 100vh;
+      background: var(--bg);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      overflow: hidden;
+      position: relative;
+    }
+
+    @media (min-width: 768px) {
+      .app-shell {
+        max-width: 560px;
+        min-height: 820px;
+        border-radius: 32px;
+        border: 1px solid var(--line);
+        box-shadow: 0 20px 50px -12px rgba(26, 24, 38, 0.14);
       }
     }
-  </script>
-  <style>
-    body { background-color: #F2EFE9; color: #1A1826; -webkit-tap-highlight-color: transparent; }
-    .view-transition { animation: fadeSlide 0.22s ease-out; }
+
+    /* Header */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 30;
+      background: rgba(250, 248, 246, 0.96);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--line);
+      padding: 14px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .header-left { display: flex; align-items: center; gap: 10px; }
+
+    .back-btn {
+      display: none;
+      align-items: center;
+      gap: 5px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: var(--card);
+      border: 1px solid var(--line);
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--ink);
+      cursor: pointer;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+    }
+    .back-btn:hover { border-color: var(--coral); color: var(--coral); }
+    .back-btn.visible { display: inline-flex; }
+
+    .brand-wrap { display: flex; align-items: center; gap: 10px; }
+    .logo-circle {
+      width: 32px; height: 32px; border-radius: 50%;
+      background: linear-gradient(135deg, var(--coral), #FF8A65);
+      color: #fff; font-weight: 800; font-size: 14px;
+      display: flex; align-items: center; justify-content: center;
+      flex-shrink: 0;
+    }
+    .brand-title-row { display: flex; align-items: center; gap: 6px; }
+    .brand-name { font-weight: 800; font-size: 15px; letter-spacing: -0.02em; }
+    .brand-tag {
+      font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em;
+      padding: 2px 8px; border-radius: 999px;
+      background: var(--coral-soft); color: var(--coral); border: 1px solid var(--coral-border);
+    }
+    .header-sub { font-size: 11px; color: var(--slate); }
+
+    .persona-badge {
+      font-size: 11px; font-weight: 700; color: var(--ink);
+      background: var(--card); border: 1px solid var(--line);
+      padding: 5px 10px; border-radius: 999px; white-space: nowrap;
+    }
+
+    /* Main */
+    main {
+      flex: 1;
+      padding: 20px;
+      overflow-y: auto;
+    }
+
+    .view { display: none; animation: fadeSlide 0.2s ease-out; }
+    .view.active { display: block; }
+    .stack > * + * { margin-top: 16px; }
+
     @keyframes fadeSlide {
       from { opacity: 0; transform: translateY(6px); }
       to { opacity: 1; transform: translateY(0); }
     }
-    /* Custom subtle scrollbar */
-    ::-webkit-scrollbar { width: 5px; height: 5px; }
-    ::-webkit-scrollbar-thumb { background: #D6D1C7; border-radius: 999px; }
+
+    /* Cards & Typography */
+    .card {
+      background: var(--card);
+      border-radius: 24px;
+      padding: 20px;
+      border: 1px solid var(--line);
+      box-shadow: 0 10px 28px -6px rgba(26, 24, 38, 0.06);
+    }
+    .card-coral { border: 2px solid var(--coral-border); }
+    .card-mint { border: 2px solid var(--mint-border); }
+    .card-lav { border: 2px solid var(--lav-border); }
+
+    .eyebrow {
+      font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em;
+      color: var(--coral);
+    }
+    .pill {
+      display: inline-block; font-size: 10px; font-weight: 700; text-transform: uppercase;
+      letter-spacing: 0.04em; padding: 3px 9px; border-radius: 999px;
+    }
+    .pill-mint { background: var(--mint-soft); color: var(--mint); }
+    .pill-lav { background: var(--lav-soft); color: var(--lav); }
+    .pill-amber { background: var(--amber-soft); color: var(--amber); }
+    .pill-coral { background: var(--coral-soft); color: var(--coral); }
+    .pill-neutral { background: var(--bg); color: var(--slate); border: 1px solid var(--line); }
+
+    h1 { font-size: 20px; font-weight: 800; line-height: 1.3; margin-top: 6px; color: var(--ink); }
+    h2 { font-size: 15px; font-weight: 800; line-height: 1.35; margin-top: 4px; color: var(--ink); }
+    h3 { font-size: 16px; font-weight: 800; line-height: 1.35; margin-top: 6px; color: var(--ink); }
+    .body-sm { font-size: 13px; color: var(--slate); margin-top: 6px; }
+    .section-label { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: var(--slate); padding-left: 4px; }
+
+    /* Snapshot Grid */
+    .snap-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin-top: 14px; }
+    .snap-box { background: var(--bg); border: 1px solid var(--line); border-radius: 16px; padding: 10px; }
+    .snap-box.alert { background: var(--coral-soft); border-color: var(--coral-border); }
+    .snap-lbl { font-size: 10px; font-weight: 700; text-transform: uppercase; color: var(--muted); }
+    .snap-box.alert .snap-lbl { color: var(--coral); }
+    .snap-val { font-size: 14px; font-weight: 800; margin-top: 2px; color: var(--ink); }
+    .snap-box.alert .snap-val { color: var(--coral-dark); }
+
+    /* Scenario Buttons */
+    .scenario-card {
+      width: 100%; text-align: left; background: var(--card);
+      border-radius: 24px; padding: 18px; border: 1px solid var(--line);
+      box-shadow: 0 8px 24px -6px rgba(26, 24, 38, 0.05);
+      cursor: pointer; transition: transform 0.12s ease, border-color 0.15s ease;
+      display: block;
+    }
+    .scenario-card:hover { border-color: var(--coral); }
+    .scenario-card:active { transform: scale(0.99); }
+    .sc-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; }
+    .sc-left { display: flex; align-items: center; gap: 12px; }
+    .num-badge {
+      width: 38px; height: 38px; border-radius: 14px;
+      display: flex; align-items: center; justify-content: center;
+      font-weight: 800; font-size: 15px; flex-shrink: 0;
+    }
+
+    /* Banners & Rows */
+    .status-banner {
+      border-radius: 18px; padding: 12px 14px;
+      display: flex; align-items: center; justify-content: space-between; gap: 10px;
+    }
+    .banner-mint { background: var(--mint-soft); border: 1px solid var(--mint-border); }
+    .banner-lav { background: var(--lav-soft); border: 1px solid var(--lav-border); }
+    .banner-amber { background: var(--amber-soft); border: 1px solid var(--amber-border); }
+
+    .kv-row { display: flex; justify-content: space-between; align-items: center; font-size: 12.5px; padding: 4px 0; }
+    .kv-divider { border-top: 1px solid var(--line); margin: 10px 0; padding-top: 10px; }
+
+    /* Action Toggles */
+    .action-btn {
+      width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 10px;
+      padding: 14px; border-radius: 18px; border: 1px solid var(--line);
+      background: var(--bg); text-align: left; cursor: pointer; transition: all 0.15s ease;
+    }
+    .action-btn:hover { border-color: var(--coral); }
+    .action-btn.applied { border: 2px solid var(--mint); background: var(--mint-soft); }
+    .action-title { font-size: 13px; font-weight: 700; color: var(--ink); }
+    .action-sub { font-size: 11px; color: var(--slate); margin-top: 2px; }
+    .action-tag {
+      padding: 4px 10px; border-radius: 999px; font-size: 12px; font-weight: 800;
+      background: var(--card); border: 1px solid var(--line); color: var(--coral); white-space: nowrap;
+    }
+    .action-btn.applied .action-tag { background: var(--mint); color: #fff; border-color: var(--mint); }
+
+    .info-strip {
+      background: var(--bg); border-radius: 14px; padding: 10px 12px;
+      font-size: 12px; color: var(--slate); display: flex; justify-content: space-between; align-items: center;
+    }
+
+    /* Buttons Grid */
+    .btn-grid { display: grid; grid-template-columns: 1fr; gap: 10px; }
+    @media (min-width: 480px) { .btn-grid { grid-template-columns: 1fr 1fr; } }
+
+    .btn-primary-lav {
+      padding: 12px 14px; border-radius: 16px; border: none;
+      background: var(--lav); color: #fff; font-size: 12px; font-weight: 700; cursor: pointer;
+    }
+    .btn-secondary {
+      padding: 12px 14px; border-radius: 16px; border: 1px solid var(--line);
+      background: var(--bg); color: var(--ink); font-size: 12px; font-weight: 700; cursor: pointer;
+    }
+    .btn-dark {
+      padding: 7px 14px; border-radius: 999px; border: none;
+      background: var(--ink); color: #fff; font-size: 12px; font-weight: 700; cursor: pointer;
+    }
+
+    /* Stepper */
+    .step-row { display: flex; align-items: flex-start; gap: 12px; font-size: 12.5px; }
+    .step-num {
+      width: 24px; height: 24px; border-radius: 50%; font-weight: 800; font-size: 11px;
+      display: flex; align-items: center; justify-content: center; flex-shrink: 0; margin-top: 2px;
+    }
+    .triage-box {
+      background: var(--coral-soft); border: 1px solid var(--coral-border);
+      border-radius: 18px; padding: 14px; font-size: 12.5px;
+    }
+
+    /* Ledger List */
+    .filter-row { display: flex; gap: 8px; overflow-x: auto; padding-bottom: 4px; }
+    .month-pill {
+      padding: 5px 12px; border-radius: 999px; font-size: 12px; font-weight: 700;
+      border: 1px solid var(--line); background: var(--bg); color: var(--slate); cursor: pointer; white-space: nowrap;
+    }
+    .month-pill.active { background: var(--coral); color: #fff; border-color: var(--coral); }
+    .ledger-scroll { max-height: 410px; overflow-y: auto; }
+    .ledger-item {
+      display: flex; justify-content: space-between; align-items: center; gap: 10px;
+      padding: 10px 0; border-bottom: 1px solid var(--line); font-size: 12px;
+    }
+
+    /* Bottom Floating Nav */
+    footer { padding: 8px 16px 16px; background: var(--bg); }
+    .bottom-nav {
+      background: var(--ink); color: #fff; border-radius: 999px;
+      padding: 10px 16px; display: flex; justify-content: space-around; align-items: center;
+      box-shadow: 0 10px 25px rgba(26, 24, 38, 0.22);
+    }
+    .nav-btn {
+      background: none; border: none; color: #9CA3AF; cursor: pointer;
+      display: flex; flex-direction: column; align-items: center; gap: 3px; font-size: 10px; font-weight: 700;
+    }
+    .nav-btn.active { color: var(--coral); }
+    .strike { text-decoration: line-through; color: var(--muted); }
   </style>
 </head>
-<body class="min-h-screen flex flex-col items-center justify-start md:justify-center md:py-8 md:px-4">
+<body>
 
-  <!-- RESPONSIVE APP SHELL: Full-bleed on Mobile, Sleek Responsive Container on Desktop -->
-  <div class="w-full md:max-w-[540px] lg:max-w-[600px] min-h-screen md:min-h-[820px] bg-jupiter-bg md:rounded-[32px] md:border md:border-jupiter-line md:shadow-jupiter-lg flex flex-col justify-between overflow-hidden relative">
-
-    <!-- TOP JUPITER EUROPA HEADER -->
-    <header class="sticky top-0 z-30 bg-jupiter-bg/95 backdrop-blur-md border-b border-jupiter-line px-4 sm:px-6 py-3.5 flex items-center justify-between">
-      <div class="flex items-center gap-3">
-        <!-- Back Button (Hidden on Landing Home View, Visible on All Scenario Views) -->
-        <button id="back-btn" onclick="goHome()" class="hidden items-center gap-1.5 px-3 py-1.5 rounded-full bg-white border border-jupiter-line text-xs font-bold text-jupiter-ink hover:border-jupiter-coral hover:text-jupiter-coral active:scale-95 transition shadow-sm">
-          <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7"/></svg>
+  <div class="app-shell">
+    <!-- TOP HEADER -->
+    <header>
+      <div class="header-left">
+        <button id="back-btn" class="back-btn" onclick="goHome()">
+          <span>←</span>
           <span>Back</span>
         </button>
-
-        <!-- Jupiter Logo Mark -->
-        <div id="brand-header" class="flex items-center gap-2.5">
-          <div class="w-8 h-8 rounded-full bg-gradient-to-tr from-jupiter-coral to-[#FF8A65] flex items-center justify-center text-white font-extrabold text-sm shadow-sm">
-            J
-          </div>
+        <div class="brand-wrap">
+          <div class="logo-circle">J</div>
           <div>
-            <div class="flex items-center gap-1.5">
-              <span class="font-extrabold text-sm sm:text-base tracking-tight text-jupiter-ink">Jupiter</span>
-              <span class="text-[10px] font-bold uppercase tracking-wider px-2 py-0.5 rounded-full bg-jupiter-coralSoft text-jupiter-coral border border-jupiter-coralBorder">Payday Runway</span>
+            <div class="brand-title-row">
+              <span class="brand-name">Jupiter</span>
+              <span class="brand-tag">Payday Runway</span>
             </div>
-            <p id="header-subtitle" class="text-[11px] text-jupiter-slate">Payday Runway</p>
+            <p id="header-subtitle" class="header-sub">Select an Objective to Explore</p>
           </div>
         </div>
       </div>
-
-      <!-- Persona Quick Badge -->
-      <div class="text-right">
-        <span class="inline-block text-[11px] font-bold text-jupiter-ink bg-white border border-jupiter-line px-2.5 py-1 rounded-full">
-          Rohan • ₹58k/mo
-        </span>
-      </div>
+      <span class="persona-badge">Rohan • ₹58k/mo</span>
     </header>
 
-    <!-- MAIN DYNAMIC VIEWPORT -->
-    <main class="flex-1 px-4 sm:px-6 py-5 overflow-y-auto space-y-5">
+    <!-- MAIN VIEWPORT -->
+    <main>
 
-      <!-- ===================================================================== -->
-      <!-- VIEW 0: FIRST PAGE — OBJECTIVE & SCENARIO SELECTOR                    -->
-      <!-- ===================================================================== -->
-      <section id="view-home" class="view-transition space-y-5">
-        <!-- Hero Greeting Card (Jupiter 2.0 Warm Coral-Cream Card) -->
-        <div class="bg-white rounded-3xl p-5 border border-jupiter-line shadow-jupiter space-y-3">
-          <div class="flex items-center justify-between">
-            <span class="text-xs font-bold uppercase tracking-wider text-jupiter-coral">Step 1 • Choose an Objective</span>
-            <span class="text-xs font-semibold text-jupiter-slate">Nov 23 • T-7 Days to Payday</span>
+      <!-- VIEW 0: FIRST PAGE OBJECTIVE SELECTOR -->
+      <section id="view-home" class="view active stack">
+        <div class="card">
+          <div style="display:flex;justify-content:space-between;align-items:center;">
+            <span class="eyebrow">Step 1 • Choose an Objective</span>
+            <span style="font-size:11px;font-weight:600;color:var(--slate);">Nov 23 • T-7 Days to Payday</span>
           </div>
-          <h1 class="text-xl sm:text-2xl font-extrabold text-jupiter-ink leading-snug">
-            Will Rohan make it to payday without a bounce or loan?
-          </h1>
-          <p class="text-xs sm:text-sm text-jupiter-slate leading-relaxed">
-            Tap any scenario below to test how <strong>Payday Runway</strong> handles a cash shortfall, admits uncertainty when data is pending, escalates ignored alerts, and computes its math on a 3-month synthetic ledger.
+          <h1>Will Rohan make it to payday without a bounce or loan?</h1>
+          <p class="body-sm">
+            Tap any scenario below to explore how <strong>Payday Runway</strong> resolves a cash shortfall, admits uncertainty when refunds are pending, escalates ignored alerts, and computes its math on a 3-month synthetic ledger.
           </p>
-
-          <!-- Compact Math Snapshot Strip -->
-          <div class="grid grid-cols-3 gap-2 pt-1">
-            <div class="bg-jupiter-bg rounded-2xl p-2.5 border border-jupiter-line">
-              <p class="text-[10px] font-semibold text-jupiter-muted uppercase">Bank Balance</p>
-              <p class="text-sm sm:text-base font-extrabold text-jupiter-ink mt-0.5">₹19,200</p>
+          <div class="snap-grid">
+            <div class="snap-box">
+              <div class="snap-lbl">Bank Balance</div>
+              <div class="snap-val">₹19,200</div>
             </div>
-            <div class="bg-jupiter-bg rounded-2xl p-2.5 border border-jupiter-line">
-              <p class="text-[10px] font-semibold text-jupiter-muted uppercase">7d Bills + Burn</p>
-              <p class="text-sm sm:text-base font-extrabold text-jupiter-coral mt-0.5">−₹21,059</p>
+            <div class="snap-box">
+              <div class="snap-lbl">7d Bills + Burn</div>
+              <div class="snap-val" style="color:var(--coral);">−₹21,059</div>
             </div>
-            <div class="bg-jupiter-coralSoft rounded-2xl p-2.5 border border-jupiter-coralBorder">
-              <p class="text-[10px] font-semibold text-jupiter-coral uppercase">Projected Gap</p>
-              <p class="text-sm sm:text-base font-extrabold text-jupiter-coralDark mt-0.5">−₹1,859</p>
+            <div class="snap-box alert">
+              <div class="snap-lbl">Projected Gap</div>
+              <div class="snap-val">−₹1,859</div>
             </div>
           </div>
         </div>
 
-        <!-- 4 OBJECTIVE / SCENARIO SELECTION CARDS -->
-        <div class="space-y-3">
-          <p class="text-xs font-bold uppercase tracking-wider text-jupiter-slate px-1">Select a Flow to Launch</p>
+        <p class="section-label">Select a Flow to Launch</p>
 
-          <!-- Card 1: Happy Path -->
-          <button onclick="openScenario('happy')" class="w-full text-left bg-white hover:bg-jupiter-coralSoft/40 active:scale-[0.99] rounded-3xl p-4 sm:p-5 border border-jupiter-line hover:border-jupiter-coral transition shadow-jupiter group">
-            <div class="flex items-start justify-between gap-3">
-              <div class="flex items-center gap-3">
-                <div class="w-10 h-10 rounded-2xl bg-jupiter-mintSoft text-jupiter-mint flex items-center justify-center font-extrabold text-base shrink-0">
-                  1
-                </div>
-                <div>
-                  <span class="text-[10px] font-bold uppercase tracking-wider text-jupiter-mint bg-jupiter-mintSoft px-2 py-0.5 rounded-full">Core Happy Path</span>
-                  <h2 class="text-base font-extrabold text-jupiter-ink mt-1 group-hover:text-jupiter-coral transition">Shortfall Detected → Resolved Without Loans</h2>
-                </div>
+        <!-- Card 1 -->
+        <button class="scenario-card" onclick="openScenario('happy')">
+          <div class="sc-top">
+            <div class="sc-left">
+              <div class="num-badge" style="background:var(--mint-soft);color:var(--mint);">1</div>
+              <div>
+                <span class="pill pill-mint">Core Happy Path</span>
+                <h2>Shortfall Detected → Resolved Without Loans</h2>
               </div>
-              <svg class="w-5 h-5 text-jupiter-muted group-hover:text-jupiter-coral shrink-0 mt-1 transition" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
             </div>
-            <p class="text-xs sm:text-sm text-jupiter-slate mt-2.5 leading-relaxed">
-              <strong>What this flow covers:</strong> Shows Rohan's exact −₹1,859 gap 7 days before salary and lets you tap <em>"Sweep ₹1,200 from Travel Pot"</em> and <em>"Skip ₹3,000 Flexible SIP"</em> to turn the runway Green—with zero credit upsells.
-            </p>
-          </button>
+            <span style="font-weight:800;color:var(--muted);">›</span>
+          </div>
+          <p class="body-sm">
+            <strong>What this flow covers:</strong> Shows Rohan's exact −₹1,859 gap 7 days before salary and lets you tap <em>"Sweep ₹1,200 from Travel Pot"</em> and <em>"Skip ₹3,000 Flexible SIP"</em> to turn the runway Green—with zero credit upsells.
+          </p>
+        </button>
 
-          <!-- Card 2: AI Not Confident -->
-          <button onclick="openScenario('unsure')" class="w-full text-left bg-white hover:bg-jupiter-lavSoft/50 active:scale-[0.99] rounded-3xl p-4 sm:p-5 border border-jupiter-line hover:border-jupiter-lav transition shadow-jupiter group">
-            <div class="flex items-start justify-between gap-3">
-              <div class="flex items-center gap-3">
-                <div class="w-10 h-10 rounded-2xl bg-jupiter-lavSoft text-jupiter-lav flex items-center justify-center font-extrabold text-base shrink-0">
-                  2
-                </div>
-                <div>
-                  <span class="text-[10px] font-bold uppercase tracking-wider text-jupiter-lav bg-jupiter-lavSoft px-2 py-0.5 rounded-full">Constraint 1 • Uncertainty</span>
-                  <h2 class="text-base font-extrabold text-jupiter-ink mt-1 group-hover:text-jupiter-lav transition">AI Not Confident ("I'm Not Sure" Holdback)</h2>
-                </div>
+        <!-- Card 2 -->
+        <button class="scenario-card" onclick="openScenario('unsure')">
+          <div class="sc-top">
+            <div class="sc-left">
+              <div class="num-badge" style="background:var(--lav-soft);color:var(--lav);">2</div>
+              <div>
+                <span class="pill pill-lav">Constraint 1 • Uncertainty</span>
+                <h2>AI Not Confident ("I'm Not Sure" Holdback)</h2>
               </div>
-              <svg class="w-5 h-5 text-jupiter-muted group-hover:text-jupiter-lav shrink-0 mt-1 transition" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
             </div>
-            <p class="text-xs sm:text-sm text-jupiter-slate mt-2.5 leading-relaxed">
-              <strong>What this flow covers:</strong> A ₹2,499 Myntra refund is still pending and Nov 30 falls on a weekend shift. Shows how the AI refuses to fake certainty, shows a range (−₹1,859 to +₹640), and asks 1 quick confirmation tap.
-            </p>
-          </button>
+            <span style="font-weight:800;color:var(--muted);">›</span>
+          </div>
+          <p class="body-sm">
+            <strong>What this flow covers:</strong> A ₹2,499 Myntra refund is still pending and Nov 30 falls on a weekend shift. Shows how the AI refuses to fake certainty, shows a range (−₹1,859 to +₹640), and asks 1 quick confirmation tap.
+          </p>
+        </button>
 
-          <!-- Card 3: User Ignores Alert -->
-          <button onclick="openScenario('ignored')" class="w-full text-left bg-white hover:bg-jupiter-amberSoft/60 active:scale-[0.99] rounded-3xl p-4 sm:p-5 border border-jupiter-line hover:border-amber-500 transition shadow-jupiter group">
-            <div class="flex items-start justify-between gap-3">
-              <div class="flex items-center gap-3">
-                <div class="w-10 h-10 rounded-2xl bg-jupiter-amberSoft text-amber-700 flex items-center justify-center font-extrabold text-base shrink-0">
-                  3
-                </div>
-                <div>
-                  <span class="text-[10px] font-bold uppercase tracking-wider text-amber-700 bg-jupiter-amberSoft px-2 py-0.5 rounded-full">Escalation Ladder</span>
-                  <h2 class="text-base font-extrabold text-jupiter-ink mt-1 group-hover:text-amber-700 transition">User Ignores T-7 Alert → T-24h NACH Cut-Off</h2>
-                </div>
+        <!-- Card 3 -->
+        <button class="scenario-card" onclick="openScenario('ignored')">
+          <div class="sc-top">
+            <div class="sc-left">
+              <div class="num-badge" style="background:var(--amber-soft);color:var(--amber);">3</div>
+              <div>
+                <span class="pill pill-amber">Escalation Ladder</span>
+                <h2>User Ignores T-7 Alert → T-24h NACH Cut-Off</h2>
               </div>
-              <svg class="w-5 h-5 text-jupiter-muted group-hover:text-amber-700 shrink-0 mt-1 transition" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
             </div>
-            <p class="text-xs sm:text-sm text-jupiter-slate mt-2.5 leading-relaxed">
-              <strong>What this flow covers:</strong> Simulates what happens when Rohan ignores the 7-day warning. Advances to 1 day before the ₹6,800 Bajaj NACH EMI, highlighting the ₹590 bounce penalty and a calm bill-priority checklist.
-            </p>
-          </button>
+            <span style="font-weight:800;color:var(--muted);">›</span>
+          </div>
+          <p class="body-sm">
+            <strong>What this flow covers:</strong> Simulates what happens when Rohan ignores the 7-day warning. Advances to 1 day before the ₹6,800 Bajaj NACH EMI, highlighting the ₹590 bounce penalty and a calm bill-priority checklist.
+          </p>
+        </button>
 
-          <!-- Card 4: Synthetic Data & Math Breakdown -->
-          <button onclick="openScenario('ledger')" class="w-full text-left bg-white hover:bg-jupiter-bg active:scale-[0.99] rounded-3xl p-4 sm:p-5 border border-jupiter-line hover:border-jupiter-ink transition shadow-jupiter group">
-            <div class="flex items-start justify-between gap-3">
-              <div class="flex items-center gap-3">
-                <div class="w-10 h-10 rounded-2xl bg-jupiter-bg text-jupiter-ink border border-jupiter-line flex items-center justify-center font-extrabold text-base shrink-0">
-                  4
-                </div>
-                <div>
-                  <span class="text-[10px] font-bold uppercase tracking-wider text-jupiter-slate bg-jupiter-bg px-2 py-0.5 rounded-full border border-jupiter-line">Data & Assumptions</span>
-                  <h2 class="text-base font-extrabold text-jupiter-ink mt-1">3-Month Synthetic Ledger & Step-by-Step Math</h2>
-                </div>
+        <!-- Card 4 -->
+        <button class="scenario-card" onclick="openScenario('ledger')">
+          <div class="sc-top">
+            <div class="sc-left">
+              <div class="num-badge" style="background:var(--bg);color:var(--ink);border:1px solid var(--line);">4</div>
+              <div>
+                <span class="pill pill-neutral">Data & Assumptions</span>
+                <h2>3-Month Synthetic Ledger & Step-by-Step Math</h2>
               </div>
-              <svg class="w-5 h-5 text-jupiter-muted group-hover:text-jupiter-ink shrink-0 mt-1 transition" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
             </div>
-            <p class="text-xs sm:text-sm text-jupiter-slate mt-2.5 leading-relaxed">
-              <strong>What this flow covers:</strong> Inspect the underlying Sep–Nov 2026 synthetic bank statement (salary, rent, EMIs, revoked Cult.fit mandate, unsettled Myntra refund), download the JSON, and verify every calculation.
-            </p>
-          </button>
-        </div>
+            <span style="font-weight:800;color:var(--muted);">›</span>
+          </div>
+          <p class="body-sm">
+            <strong>What this flow covers:</strong> Inspect the underlying Sep–Nov 2026 synthetic bank statement (salary, rent, EMIs, revoked Cult.fit mandate, unsettled Myntra refund), download the JSON, and verify every calculation.
+          </p>
+        </button>
       </section>
 
-      <!-- ===================================================================== -->
-      <!-- VIEW 1: HAPPY PATH SCENARIO                                           -->
-      <!-- ===================================================================== -->
-      <section id="view-happy" class="hidden view-transition space-y-4">
-        <!-- Context Banner -->
-        <div class="bg-jupiter-mintSoft border border-emerald-200 rounded-2xl p-3.5 flex items-center justify-between">
+      <!-- VIEW 1: HAPPY PATH -->
+      <section id="view-happy" class="view stack">
+        <div class="status-banner banner-mint">
           <div>
-            <p class="text-[11px] font-bold uppercase tracking-wider text-jupiter-mint">Scenario 1 • Happy Path</p>
-            <p class="text-xs text-jupiter-ink font-medium mt-0.5">Mon, Nov 23 (T-7 Days) • Confidence: <strong>96%</strong></p>
+            <div class="eyebrow" style="color:var(--mint);">Scenario 1 • Happy Path</div>
+            <div style="font-size:12px;font-weight:600;margin-top:2px;">Mon, Nov 23 (T-7 Days) • Confidence: <strong>96%</strong></div>
           </div>
-          <span id="happy-pill" class="px-3 py-1 rounded-full text-xs font-extrabold bg-amber-100 text-amber-800">
-            −₹1,859 Short
-          </span>
+          <span id="happy-pill" class="pill pill-amber" style="font-size:11px;padding:5px 10px;">−₹1,859 Short</span>
         </div>
 
-        <!-- Jupiter Balance & Runway Card -->
-        <div class="bg-white rounded-3xl p-5 border border-jupiter-line shadow-jupiter space-y-3">
-          <div class="flex justify-between items-center">
-            <span class="text-xs font-semibold text-jupiter-slate">Jupiter Savings •••• 4821</span>
-            <span class="text-xs font-bold text-jupiter-ink">₹19,200</span>
+        <div class="card">
+          <div class="kv-row">
+            <span style="color:var(--slate);font-weight:600;">Jupiter Savings •••• 4821</span>
+            <strong>₹19,200</strong>
           </div>
-          <div class="flex justify-between items-center text-xs">
-            <span class="text-jupiter-slate">Locked 7-Day Bills (Nov 25–28)</span>
-            <span class="font-bold text-rose-600">− ₹19,379</span>
+          <div class="kv-row">
+            <span style="color:var(--slate);">Locked 7-Day Bills (Nov 25–28)</span>
+            <strong style="color:var(--rose);">− ₹19,379</strong>
           </div>
-          <div class="flex justify-between items-center text-xs">
-            <span class="text-jupiter-slate">Daily Essentials (7d × ₹200) + ₹280 Cushion</span>
-            <span class="font-bold text-jupiter-ink">− ₹1,680</span>
+          <div class="kv-row">
+            <span style="color:var(--slate);">Daily Essentials (7d × ₹200) + ₹280 Cushion</span>
+            <strong>− ₹1,680</strong>
           </div>
-          <div class="border-t border-jupiter-line pt-3 flex justify-between items-center">
-            <span class="text-sm font-extrabold text-jupiter-ink">True Spendable Runway</span>
-            <span id="happy-runway-val" class="text-lg font-extrabold text-jupiter-coral">− ₹1,859 Short</span>
+          <div class="kv-row kv-divider">
+            <strong style="font-size:14px;">True Spendable Runway</strong>
+            <strong id="happy-runway-val" style="font-size:16px;color:var(--coral);">− ₹1,859 Short</strong>
           </div>
         </div>
 
-        <!-- Actionable Zero-Loan Fixes Card -->
-        <div id="happy-action-card" class="bg-white rounded-3xl p-5 border-2 border-jupiter-coralBorder shadow-jupiter space-y-4">
+        <div id="happy-action-card" class="card card-coral stack">
           <div>
-            <span class="text-[10px] font-bold uppercase tracking-wider text-jupiter-coral bg-jupiter-coralSoft px-2.5 py-1 rounded-full">Actionable Non-Loan Fixes</span>
-            <h3 id="happy-headline" class="text-base font-extrabold text-jupiter-ink mt-2">
-              Your Bajaj EMI (₹6,800 on Nov 27) is short by ₹1,859.
-            </h3>
-            <p id="happy-subtext" class="text-xs sm:text-sm text-jupiter-slate mt-1 leading-relaxed">
-              Tap one or both zero-fee actions below to cover all bills before payday:
-            </p>
+            <span class="pill pill-coral">Actionable Non-Loan Fixes</span>
+            <h3 id="happy-headline">Your Bajaj EMI (₹6,800 on Nov 27) is short by ₹1,859.</h3>
+            <p id="happy-subtext" class="body-sm">Tap one or both zero-fee actions below to cover all bills before payday:</p>
           </div>
 
-          <div class="space-y-2.5">
-            <!-- Action 1: Pot Sweep -->
-            <button onclick="togglePot()" id="btn-pot" class="w-full flex items-center justify-between p-3.5 rounded-2xl border border-jupiter-line bg-jupiter-bg hover:border-jupiter-coral transition text-left">
+          <div class="stack" style="margin-top:12px;">
+            <button id="btn-pot" class="action-btn" onclick="togglePot()">
               <div>
-                <p id="pot-title" class="text-xs sm:text-sm font-bold text-jupiter-ink">1. Sweep ₹1,200 from Travel Pot</p>
-                <p class="text-[11px] text-jupiter-slate mt-0.5">Available in Travel Pot: ₹5,400 • Instant & ₹0 fee</p>
+                <div id="pot-title" class="action-title">1. Sweep ₹1,200 from Travel Pot</div>
+                <div class="action-sub">Available in Travel Pot: ₹5,400 • Instant & ₹0 fee</div>
               </div>
-              <span id="pot-badge" class="px-2.5 py-1 rounded-full text-xs font-extrabold bg-white border border-jupiter-line text-jupiter-coral">
-                +₹1,200
-              </span>
+              <span id="pot-badge" class="action-tag">+₹1,200</span>
             </button>
 
-            <!-- Action 2: Skip Flexible SIP -->
-            <button onclick="toggleSip()" id="btn-sip" class="w-full flex items-center justify-between p-3.5 rounded-2xl border border-jupiter-line bg-jupiter-bg hover:border-jupiter-coral transition text-left">
+            <button id="btn-sip" class="action-btn" onclick="toggleSip()">
               <div>
-                <p id="sip-title" class="text-xs sm:text-sm font-bold text-jupiter-ink">2. Skip Nov 26 Zerodha SIP (1 month)</p>
-                <p class="text-[11px] text-jupiter-slate mt-0.5">Flexible UPI Autopay • Zero lender/CIBIL penalty</p>
+                <div id="sip-title" class="action-title">2. Skip Nov 26 Zerodha SIP (1 month)</div>
+                <div class="action-sub">Flexible UPI Autopay • Zero lender/CIBIL penalty</div>
               </div>
-              <span id="sip-badge" class="px-2.5 py-1 rounded-full text-xs font-extrabold bg-white border border-jupiter-line text-jupiter-coral">
-                +₹3,000
-              </span>
+              <span id="sip-badge" class="action-tag">+₹3,000</span>
             </button>
           </div>
 
-          <!-- Daily Spend Cap Note -->
-          <div class="bg-jupiter-bg rounded-2xl p-3 text-xs text-jupiter-slate flex items-center justify-between">
+          <div class="info-strip">
             <span>Recommended Daily UPI Limit (Nov 23–30):</span>
-            <strong id="daily-cap" class="text-jupiter-ink">₹200 / day</strong>
+            <strong style="color:var(--ink);">₹200 / day</strong>
           </div>
         </div>
 
-        <!-- Upcoming Bills List -->
-        <div class="bg-white rounded-3xl p-5 border border-jupiter-line shadow-jupiter space-y-2.5">
-          <h4 class="text-xs font-bold uppercase tracking-wider text-jupiter-slate">Upcoming 7-Day Bills</h4>
-          <div class="flex justify-between text-xs py-1.5 border-b border-jupiter-line">
+        <div class="card">
+          <div class="section-label" style="padding:0;margin-bottom:8px;">Upcoming 7-Day Bills</div>
+          <div class="kv-row" style="border-bottom:1px solid var(--line);padding:8px 0;">
             <span>25 Nov • Airtel Fiber (UPI Autopay)</span>
             <strong>₹1,179</strong>
           </div>
-          <div class="flex justify-between text-xs py-1.5 border-b border-jupiter-line">
+          <div class="kv-row" style="border-bottom:1px solid var(--line);padding:8px 0;">
             <span id="sip-list-label">26 Nov • Zerodha SIP (Flexible)</span>
             <strong id="sip-list-amt">₹3,000</strong>
           </div>
-          <div class="flex justify-between text-xs py-1.5 border-b border-jupiter-line">
-            <span class="text-rose-700 font-semibold">27 Nov • Bajaj Finserv EMI (Priority #1 NACH)</span>
-            <strong class="text-rose-700">₹6,800</strong>
+          <div class="kv-row" style="border-bottom:1px solid var(--line);padding:8px 0;">
+            <span style="color:var(--rose);font-weight:700;">27 Nov • Bajaj Finserv EMI (Priority #1 NACH)</span>
+            <strong style="color:var(--rose);">₹6,800</strong>
           </div>
-          <div class="flex justify-between text-xs py-1.5 border-b border-jupiter-line">
+          <div class="kv-row" style="border-bottom:1px solid var(--line);padding:8px 0;">
             <span>28 Nov • Jupiter Edge Card Bill</span>
             <strong>₹8,400</strong>
           </div>
-          <div class="flex justify-between text-xs py-1 text-jupiter-muted line-through">
+          <div class="kv-row strike" style="padding-top:8px;">
             <span>26 Nov • Cult.fit (Revoked Nov 22 — Excluded)</span>
             <span>₹1,499</span>
           </div>
         </div>
       </section>
 
-      <!-- ===================================================================== -->
-      <!-- VIEW 2: AI NOT CONFIDENT (HOLDBACK MODE)                              -->
-      <!-- ===================================================================== -->
-      <section id="view-unsure" class="hidden view-transition space-y-4">
-        <div class="bg-jupiter-lavSoft border border-purple-200 rounded-2xl p-3.5 flex items-center justify-between">
+      <!-- VIEW 2: AI NOT CONFIDENT -->
+      <section id="view-unsure" class="view stack">
+        <div class="status-banner banner-lav">
           <div>
-            <p class="text-[11px] font-bold uppercase tracking-wider text-jupiter-lav">Scenario 2 • Constraint 1 Guardrail</p>
-            <p class="text-xs text-jupiter-ink font-medium mt-0.5">Confidence Score: <strong>52%</strong> (Below 80% Threshold)</p>
+            <div class="eyebrow" style="color:var(--lav);">Scenario 2 • Constraint 1 Guardrail</div>
+            <div style="font-size:12px;font-weight:600;margin-top:2px;">Confidence Score: <strong>52%</strong> (Below 80% Threshold)</div>
           </div>
-          <span class="px-3 py-1 rounded-full text-xs font-extrabold bg-purple-100 text-jupiter-lav">
-            Holdback Active
-          </span>
+          <span class="pill pill-lav" style="font-size:11px;padding:5px 10px;">Holdback Active</span>
         </div>
 
-        <div class="bg-white rounded-3xl p-5 border-2 border-purple-200 shadow-jupiter space-y-4">
+        <div class="card card-lav stack">
           <div>
-            <span class="text-[10px] font-bold uppercase tracking-wider text-jupiter-lav bg-jupiter-lavSoft px-2.5 py-1 rounded-full">I'm Not 100% Sure Yet</span>
-            <h3 class="text-lg font-extrabold text-jupiter-ink mt-2">
-              Your runway is between −₹1,859 and +₹640
-            </h3>
-            <p class="text-xs sm:text-sm text-jupiter-slate mt-1 leading-relaxed">
-              I won't show a green <em>"You're Safe"</em> badge because two signals haven't settled yet:
-            </p>
+            <span class="pill pill-lav">I'm Not 100% Sure Yet</span>
+            <h3>Your runway is between −₹1,859 and +₹640</h3>
+            <p class="body-sm">I won't show a green <em>"You're Safe"</em> badge because two signals haven't settled yet:</p>
           </div>
 
-          <div class="space-y-2.5">
-            <div class="bg-jupiter-bg rounded-2xl p-3.5 border border-jupiter-line">
-              <p class="text-xs font-bold text-jupiter-ink">1. Unsettled Myntra Refund (₹2,499)</p>
-              <p class="text-xs text-jupiter-slate mt-0.5">Initiated Nov 21, but not yet credited to your bank. If it arrives after Nov 27, your Bajaj EMI could bounce.</p>
-            </div>
-            <div class="bg-jupiter-bg rounded-2xl p-3.5 border border-jupiter-line">
-              <p class="text-xs font-bold text-jupiter-ink">2. Weekend / Monday Payday Timing</p>
-              <p class="text-xs text-jupiter-slate mt-0.5">Nov 30 is Monday; your employer credited salary on the 1st in two prior months.</p>
-            </div>
+          <div class="snap-box" style="padding:14px;">
+            <div style="font-size:12.5px;font-weight:800;">1. Unsettled Myntra Refund (₹2,499)</div>
+            <p class="body-sm" style="font-size:12px;">Initiated Nov 21, but not yet credited to your bank. If it arrives after Nov 27, your Bajaj EMI could bounce.</p>
           </div>
 
-          <div id="unsure-feedback" class="hidden bg-jupiter-mintSoft border border-emerald-200 rounded-2xl p-3 text-xs text-jupiter-mint font-semibold"></div>
+          <div class="snap-box" style="padding:14px;">
+            <div style="font-size:12.5px;font-weight:800;">2. Weekend / Monday Payday Timing</div>
+            <p class="body-sm" style="font-size:12px;">Nov 30 is Monday; your employer credited salary on the 1st in two prior months.</p>
+          </div>
 
-          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 pt-1">
-            <button onclick="resolveUnsure('safe_plan')" class="w-full py-3 px-4 rounded-2xl bg-jupiter-lav text-white text-xs font-bold hover:opacity-95 active:scale-95 transition">
-              Plan Without Refund (Safest)
-            </button>
-            <button onclick="resolveUnsure('dec1')" class="w-full py-3 px-4 rounded-2xl bg-jupiter-bg border border-jupiter-line text-jupiter-ink text-xs font-bold hover:border-jupiter-lav active:scale-95 transition">
-              Confirm Salary Lands Dec 1
-            </button>
+          <div id="unsure-feedback" style="display:none;background:var(--mint-soft);border:1px solid var(--mint-border);border-radius:14px;padding:12px;font-size:12px;font-weight:700;color:var(--mint);"></div>
+
+          <div class="btn-grid">
+            <button class="btn-primary-lav" onclick="resolveUnsure('safe_plan')">Plan Without Refund (Safest)</button>
+            <button class="btn-secondary" onclick="resolveUnsure('dec1')">Confirm Salary Lands Dec 1</button>
           </div>
         </div>
       </section>
 
-      <!-- ===================================================================== -->
-      <!-- VIEW 3: USER IGNORES ALERT (ESCALATION LADDER)                        -->
-      <!-- ===================================================================== -->
-      <section id="view-ignored" class="hidden view-transition space-y-4">
-        <div class="bg-jupiter-amberSoft border border-amber-200 rounded-2xl p-3.5 flex items-center justify-between">
+      <!-- VIEW 3: USER IGNORES ALERT -->
+      <section id="view-ignored" class="view stack">
+        <div class="status-banner banner-amber">
           <div>
-            <p class="text-[11px] font-bold uppercase tracking-wider text-amber-800">Scenario 3 • Escalation Ladder</p>
-            <p class="text-xs text-jupiter-ink font-medium mt-0.5">T-7 Alert Ignored → Clock at <strong>Thu, Nov 26 (T-24h)</strong></p>
+            <div class="eyebrow" style="color:var(--amber);">Scenario 3 • Escalation Ladder</div>
+            <div style="font-size:12px;font-weight:600;margin-top:2px;">T-7 Alert Ignored → Clock at <strong>Thu, Nov 26 (T-24h)</strong></div>
           </div>
-          <span class="px-3 py-1 rounded-full text-xs font-extrabold bg-rose-100 text-rose-700">
-            NACH Locks Today
-          </span>
+          <span class="pill" style="background:var(--rose-soft);color:var(--rose);font-size:11px;padding:5px 10px;">NACH Locks Today</span>
         </div>
 
-        <!-- Timeline Stepper -->
-        <div class="bg-white rounded-3xl p-5 border border-jupiter-line shadow-jupiter space-y-4">
-          <h3 class="text-sm font-extrabold text-jupiter-ink">How Payday Runway Escalates Without Spamming</h3>
+        <div class="card stack">
+          <h3 style="margin-top:0;">How Payday Runway Escalates Without Spamming</h3>
 
-          <div class="space-y-3 text-xs">
-            <div class="flex items-start gap-3 opacity-60">
-              <span class="w-6 h-6 rounded-full bg-gray-200 text-gray-700 font-bold flex items-center justify-center shrink-0">1</span>
-              <div>
-                <p class="font-bold text-jupiter-ink">Mon, Nov 23 (T-7 Days) — Push #1 Sent</p>
-                <p class="text-jupiter-slate">User swiped away notification without taking action.</p>
-              </div>
-            </div>
-
-            <div class="flex items-start gap-3 opacity-75">
-              <span class="w-6 h-6 rounded-full bg-amber-100 text-amber-800 font-bold flex items-center justify-center shrink-0">2</span>
-              <div>
-                <p class="font-bold text-jupiter-ink">Wed, Nov 25 (T-48h) — Push #2 (Final Push Cap Reached)</p>
-                <p class="text-jupiter-slate">Warned before NPCI NACH modification window closed. Zero further pushes sent.</p>
-              </div>
-            </div>
-
-            <div class="flex items-start gap-3">
-              <span class="w-6 h-6 rounded-full bg-jupiter-coral text-white font-bold flex items-center justify-center shrink-0">3</span>
-              <div>
-                <p class="font-bold text-jupiter-coral">Thu, Nov 26 (T-24h) — In-App Triage Card</p>
-                <p class="text-jupiter-slate">₹6,800 Bajaj Finserv NACH EMI debits tomorrow morning. A bounce costs ~₹590 + CIBIL impact.</p>
-              </div>
-            </div>
-          </div>
-
-          <!-- Non-Predatory Bill Triage Checklist -->
-          <div class="bg-jupiter-coralSoft border border-jupiter-coralBorder rounded-2xl p-4 space-y-2.5">
-            <p class="text-xs font-extrabold text-jupiter-coralDark uppercase tracking-wider">Priority Triage Checklist (Zero Loan Upsells)</p>
-            <div class="text-xs text-jupiter-ink space-y-2">
-              <p><strong>Priority 1 (Protect Credit Score):</strong> Transfer <strong>₹1,900</strong> via IMPS/UPI from another bank account before 6:00 PM today so your ₹6,800 Bajaj NACH EMI clears.</p>
-              <p><strong>Priority 2 (Avoid Card Bounce):</strong> Pay Jupiter Edge Card <strong>Minimum Due (₹420)</strong> instead of ₹8,400 full due on Nov 28 to prevent a late fee while keeping cash safe.</p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <!-- ===================================================================== -->
-      <!-- VIEW 4: 3-MONTH SYNTHETIC DATA & MATH INSPECTOR                       -->
-      <!-- ===================================================================== -->
-      <section id="view-ledger" class="hidden view-transition space-y-4">
-        <div class="bg-white rounded-3xl p-5 border border-jupiter-line shadow-jupiter space-y-3">
-          <div class="flex items-center justify-between">
+          <div class="step-row" style="opacity:0.65;">
+            <span class="step-num" style="background:#E5E7EB;color:#374151;">1</span>
             <div>
-              <span class="text-[10px] font-bold uppercase tracking-wider text-jupiter-coral">Synthetic Dataset • 3 Months</span>
-              <h3 class="text-base font-extrabold text-jupiter-ink mt-0.5">Rohan Verma (Sep – Nov 2026)</h3>
+              <strong>Mon, Nov 23 (T-7 Days) — Push #1 Sent</strong>
+              <p class="body-sm" style="font-size:12px;margin-top:2px;">User swiped away notification without taking action.</p>
             </div>
-            <button onclick="downloadJSON()" class="px-3 py-1.5 rounded-full bg-jupiter-ink text-white text-xs font-bold hover:opacity-90 transition">
-              Download JSON
-            </button>
           </div>
 
-          <!-- Month Filter Pills -->
-          <div class="flex gap-2 pt-1 overflow-x-auto">
-            <button onclick="filterLedger('ALL')" id="tab-ALL" class="month-pill px-3 py-1 rounded-full text-xs font-bold bg-jupiter-coral text-white">All (3 Mos)</button>
-            <button onclick="filterLedger('2026-09')" id="tab-2026-09" class="month-pill px-3 py-1 rounded-full text-xs font-bold bg-jupiter-bg text-jupiter-slate border border-jupiter-line">Sep '26</button>
-            <button onclick="filterLedger('2026-10')" id="tab-2026-10" class="month-pill px-3 py-1 rounded-full text-xs font-bold bg-jupiter-bg text-jupiter-slate border border-jupiter-line">Oct '26</button>
-            <button onclick="filterLedger('2026-11')" id="tab-2026-11" class="month-pill px-3 py-1 rounded-full text-xs font-bold bg-jupiter-bg text-jupiter-slate border border-jupiter-line">Nov '26</button>
+          <div class="step-row" style="opacity:0.8;">
+            <span class="step-num" style="background:var(--amber-soft);color:var(--amber);">2</span>
+            <div>
+              <strong>Wed, Nov 25 (T-48h) — Push #2 (Final Push Cap Reached)</strong>
+              <p class="body-sm" style="font-size:12px;margin-top:2px;">Warned before NPCI NACH modification window closed. Zero further pushes sent.</p>
+            </div>
           </div>
 
-          <!-- Transaction List -->
-          <div id="ledger-list" class="divide-y divide-jupiter-line max-h-[420px] overflow-y-auto pr-1"></div>
+          <div class="step-row">
+            <span class="step-num" style="background:var(--coral);color:#fff;">3</span>
+            <div>
+              <strong style="color:var(--coral);">Thu, Nov 26 (T-24h) — In-App Triage Card</strong>
+              <p class="body-sm" style="font-size:12px;margin-top:2px;">₹6,800 Bajaj Finserv NACH EMI debits tomorrow morning. A bounce costs ~₹590 + CIBIL impact.</p>
+            </div>
+          </div>
+
+          <div class="triage-box stack" style="gap:8px;">
+            <div class="eyebrow" style="color:var(--coral-dark);">Priority Triage Checklist (Zero Loan Upsells)</div>
+            <p style="font-size:12px;"><strong>Priority 1 (Protect Credit Score):</strong> Transfer <strong>₹1,900</strong> via IMPS/UPI from another bank account before 6:00 PM today so your ₹6,800 Bajaj NACH EMI clears.</p>
+            <p style="font-size:12px;margin-top:8px;"><strong>Priority 2 (Avoid Card Bounce):</strong> Pay Jupiter Edge Card <strong>Minimum Due (₹420)</strong> instead of ₹8,400 full due on Nov 28 to prevent a late fee while keeping cash safe.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- VIEW 4: 3-MONTH SYNTHETIC LEDGER -->
+      <section id="view-ledger" class="view stack">
+        <div class="card stack">
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:8px;">
+            <div>
+              <span class="eyebrow">Synthetic Dataset • 3 Months</span>
+              <h3 style="margin-top:2px;">Rohan Verma (Sep – Nov 2026)</h3>
+            </div>
+            <button class="btn-dark" onclick="downloadJSON()">Download JSON</button>
+          </div>
+
+          <div class="filter-row">
+            <button id="tab-ALL" class="month-pill active" onclick="filterLedger('ALL')">All (3 Mos)</button>
+            <button id="tab-2026-09" class="month-pill" onclick="filterLedger('2026-09')">Sep '26</button>
+            <button id="tab-2026-10" class="month-pill" onclick="filterLedger('2026-10')">Oct '26</button>
+            <button id="tab-2026-11" class="month-pill" onclick="filterLedger('2026-11')">Nov '26</button>
+          </div>
+
+          <div id="ledger-list" class="ledger-scroll"></div>
         </div>
       </section>
 
     </main>
 
-    <!-- JUPITER 2.0 SIGNATURE DARK FLOATING BOTTOM NAVIGATION BAR -->
-    <footer class="px-4 pb-4 pt-2 bg-jupiter-bg">
-      <nav class="bg-jupiter-ink text-white rounded-full px-4 py-2.5 flex items-center justify-around shadow-lg">
-        <button onclick="goHome()" id="nav-home" class="flex flex-col items-center gap-0.5 text-jupiter-coral transition">
-          <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path d="M10.707 2.293a1 1 0 00-1.414 0l-7 7a1 1 0 001.414 1.414L4 10.414V17a1 1 0 001 1h2a1 1 0 001-1v-2a1 1 0 011-1h2a1 1 0 011 1v2a1 1 0 001 1h2a1 1 0 001-1v-6.586l.293.293a1 1 0 001.414-1.414l-7-7z"/></svg>
-          <span class="text-[10px] font-bold">Scenarios</span>
+    <!-- BOTTOM FLOATING NAV -->
+    <footer>
+      <nav class="bottom-nav">
+        <button id="nav-home" class="nav-btn active" onclick="goHome()">
+          <span style="font-size:14px;">⌂</span>
+          <span>Scenarios</span>
         </button>
-        <button onclick="openScenario('happy')" id="nav-happy" class="flex flex-col items-center gap-0.5 text-gray-400 hover:text-white transition">
-          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
-          <span class="text-[10px] font-semibold">Runway</span>
+        <button id="nav-happy" class="nav-btn" onclick="openScenario('happy')">
+          <span style="font-size:14px;">₹</span>
+          <span>Runway</span>
         </button>
-        <button onclick="openScenario('unsure')" id="nav-unsure" class="flex flex-col items-center gap-0.5 text-gray-400 hover:text-white transition">
-          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8.228 9c.549-1.165 2.03-2 3.772-2 2.21 0 4 1.343 4 3 0 1.4-1.278 2.575-3.006 2.907-.542.104-.994.54-.994 1.093m0 3h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
-          <span class="text-[10px] font-semibold">Holdback</span>
+        <button id="nav-unsure" class="nav-btn" onclick="openScenario('unsure')">
+          <span style="font-size:14px;">?</span>
+          <span>Holdback</span>
         </button>
-        <button onclick="openScenario('ledger')" id="nav-ledger" class="flex flex-col items-center gap-0.5 text-gray-400 hover:text-white transition">
-          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 17v-2m3 2v-4m3 4v-6m2 10H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
-          <span class="text-[10px] font-semibold">3M Data</span>
+        <button id="nav-ledger" class="nav-btn" onclick="openScenario('ledger')">
+          <span style="font-size:14px;">≡</span>
+          <span>3M Data</span>
         </button>
       </nav>
     </footer>
-
   </div>
 
 <script>
@@ -482,7 +638,6 @@ const syntheticLedger = [
   { date: "2026-09-26", desc: "UPI AUTOPAY - ZERODHA SIP", type: "DEBIT", amount: 3000, tag: "SIP_FLEX" },
   { date: "2026-09-27", desc: "NACH DR - BAJAJ FINSERV EMI", type: "DEBIT", amount: 6800, tag: "EMI_LOCKED" },
   { date: "2026-09-28", desc: "JUPITER EDGE CARD BILL PAY", type: "DEBIT", amount: 7900, tag: "CARD_BILL" },
-
   { date: "2026-10-01", desc: "NEFT SAL - ACME TECH SOLUTIONS", type: "CREDIT", amount: 58000, tag: "SALARY" },
   { date: "2026-10-02", desc: "UPI - SURESH LANDLORD RENT", type: "DEBIT", amount: 16500, tag: "RENT" },
   { date: "2026-10-14", desc: "UPI - FESTIVE SHOPPING & DINING", type: "DEBIT", amount: 14200, tag: "BURN" },
@@ -491,7 +646,6 @@ const syntheticLedger = [
   { date: "2026-10-26", desc: "UPI AUTOPAY - ZERODHA SIP", type: "DEBIT", amount: 3000, tag: "SIP_FLEX" },
   { date: "2026-10-27", desc: "NACH DR - BAJAJ FINSERV EMI", type: "DEBIT", amount: 6800, tag: "EMI_LOCKED" },
   { date: "2026-10-28", desc: "JUPITER EDGE CARD BILL PAY", type: "DEBIT", amount: 8800, tag: "CARD_BILL" },
-
   { date: "2026-11-01", desc: "NEFT SAL - ACME TECH SOLUTIONS", type: "CREDIT", amount: 58000, tag: "SALARY" },
   { date: "2026-11-02", desc: "UPI - SURESH LANDLORD RENT", type: "DEBIT", amount: 16500, tag: "RENT" },
   { date: "2026-11-12", desc: "UPI - MYNTRA ORDER #8821", type: "DEBIT", amount: 2499, tag: "RETURNED" },
@@ -506,38 +660,28 @@ const syntheticLedger = [
 
 let potSwept = false;
 let sipSkipped = false;
-
 const views = ['view-home', 'view-happy', 'view-unsure', 'view-ignored', 'view-ledger'];
 
-function updateNavHighlight(activeKey) {
+function updateNav(activeKey) {
   ['nav-home', 'nav-happy', 'nav-unsure', 'nav-ledger'].forEach(id => {
     const el = document.getElementById(id);
-    if (!el) return;
-    if (id === 'nav-' + activeKey) {
-      el.classList.remove('text-gray-400');
-      el.classList.add('text-jupiter-coral');
-    } else {
-      el.classList.remove('text-jupiter-coral');
-      el.classList.add('text-gray-400');
-    }
+    if (el) el.classList.toggle('active', id === 'nav-' + activeKey);
   });
 }
 
 function goHome() {
-  views.forEach(v => document.getElementById(v).classList.add('hidden'));
-  document.getElementById('view-home').classList.remove('hidden');
-  document.getElementById('back-btn').classList.add('hidden');
-  document.getElementById('back-btn').classList.remove('flex');
+  views.forEach(v => document.getElementById(v).classList.remove('active'));
+  document.getElementById('view-home').classList.add('active');
+  document.getElementById('back-btn').classList.remove('visible');
   document.getElementById('header-subtitle').innerText = 'Select an Objective to Explore';
-  updateNavHighlight('home');
+  updateNav('home');
   window.scrollTo({ top: 0, behavior: 'smooth' });
 }
 
 function openScenario(name) {
-  views.forEach(v => document.getElementById(v).classList.add('hidden'));
-  document.getElementById('view-' + name).classList.remove('hidden');
-  document.getElementById('back-btn').classList.remove('hidden');
-  document.getElementById('back-btn').classList.add('flex');
+  views.forEach(v => document.getElementById(v).classList.remove('active'));
+  document.getElementById('view-' + name).classList.add('active');
+  document.getElementById('back-btn').classList.add('visible');
 
   const titles = {
     happy: 'Scenario 1 • Happy Path',
@@ -546,22 +690,15 @@ function openScenario(name) {
     ledger: 'Scenario 4 • 3-Month Synthetic Data'
   };
   document.getElementById('header-subtitle').innerText = titles[name] || 'Payday Runway';
-  updateNavHighlight(name === 'ignored' ? 'happy' : name);
+  updateNav(name === 'ignored' ? 'happy' : name);
 
   if (name === 'happy') renderHappyState();
   if (name === 'ledger') filterLedger('ALL');
   window.scrollTo({ top: 0, behavior: 'smooth' });
 }
 
-function togglePot() {
-  potSwept = !potSwept;
-  renderHappyState();
-}
-
-function toggleSip() {
-  sipSkipped = !sipSkipped;
-  renderHappyState();
-}
+function togglePot() { potSwept = !potSwept; renderHappyState(); }
+function toggleSip() { sipSkipped = !sipSkipped; renderHappyState(); }
 
 function renderHappyState() {
   const net = -1859 + (potSwept ? 1200 : 0) + (sipSkipped ? 3000 : 0);
@@ -572,113 +709,85 @@ function renderHappyState() {
   const card = document.getElementById('happy-action-card');
 
   const potBtn = document.getElementById('btn-pot');
-  const potTitle = document.getElementById('pot-title');
-  const potBadge = document.getElementById('pot-badge');
+  potBtn.classList.toggle('applied', potSwept);
+  document.getElementById('pot-title').innerText = potSwept ? '✓ Swept ₹1,200 from Travel Pot' : '1. Sweep ₹1,200 from Travel Pot';
+  document.getElementById('pot-badge').innerText = potSwept ? 'Applied' : '+₹1,200';
 
   const sipBtn = document.getElementById('btn-sip');
-  const sipTitle = document.getElementById('sip-title');
-  const sipBadge = document.getElementById('sip-badge');
-
-  if (potSwept) {
-    potBtn.className = "w-full flex items-center justify-between p-3.5 rounded-2xl border-2 border-jupiter-mint bg-jupiter-mintSoft transition text-left";
-    potTitle.innerText = "✓ Swept ₹1,200 from Travel Pot";
-    potBadge.className = "px-2.5 py-1 rounded-full text-xs font-extrabold bg-jupiter-mint text-white";
-    potBadge.innerText = "Applied";
-  } else {
-    potBtn.className = "w-full flex items-center justify-between p-3.5 rounded-2xl border border-jupiter-line bg-jupiter-bg hover:border-jupiter-coral transition text-left";
-    potTitle.innerText = "1. Sweep ₹1,200 from Travel Pot";
-    potBadge.className = "px-2.5 py-1 rounded-full text-xs font-extrabold bg-white border border-jupiter-line text-jupiter-coral";
-    potBadge.innerText = "+₹1,200";
-  }
-
-  if (sipSkipped) {
-    sipBtn.className = "w-full flex items-center justify-between p-3.5 rounded-2xl border-2 border-jupiter-mint bg-jupiter-mintSoft transition text-left";
-    sipTitle.innerText = "✓ Nov 26 Zerodha SIP Skipped";
-    sipBadge.className = "px-2.5 py-1 rounded-full text-xs font-extrabold bg-jupiter-mint text-white";
-    sipBadge.innerText = "Applied";
-    document.getElementById('sip-list-label').classList.add('line-through', 'text-jupiter-muted');
-    document.getElementById('sip-list-amt').innerText = "₹0 (Skipped)";
-  } else {
-    sipBtn.className = "w-full flex items-center justify-between p-3.5 rounded-2xl border border-jupiter-line bg-jupiter-bg hover:border-jupiter-coral transition text-left";
-    sipTitle.innerText = "2. Skip Nov 26 Zerodha SIP (1 month)";
-    sipBadge.className = "px-2.5 py-1 rounded-full text-xs font-extrabold bg-white border border-jupiter-line text-jupiter-coral";
-    sipBadge.innerText = "+₹3,000";
-    document.getElementById('sip-list-label').classList.remove('line-through', 'text-jupiter-muted');
-    document.getElementById('sip-list-amt').innerText = "₹3,000";
-  }
+  sipBtn.classList.toggle('applied', sipSkipped);
+  document.getElementById('sip-title').innerText = sipSkipped ? '✓ Nov 26 Zerodha SIP Skipped' : '2. Skip Nov 26 Zerodha SIP (1 month)';
+  document.getElementById('sip-badge').innerText = sipSkipped ? 'Applied' : '+₹3,000';
+  document.getElementById('sip-list-label').classList.toggle('strike', sipSkipped);
+  document.getElementById('sip-list-amt').innerText = sipSkipped ? '₹0 (Skipped)' : '₹3,000';
 
   if (net >= 0) {
-    pill.className = "px-3 py-1 rounded-full text-xs font-extrabold bg-jupiter-mint text-white";
+    pill.style.background = 'var(--mint)';
+    pill.style.color = '#fff';
     pill.innerText = `+₹${net.toLocaleString()} Safe`;
-    runwayVal.className = "text-lg font-extrabold text-jupiter-mint";
+    runwayVal.style.color = 'var(--mint)';
     runwayVal.innerText = `+ ₹${net.toLocaleString()} Safe Buffer`;
-    card.className = "bg-white rounded-3xl p-5 border-2 border-emerald-300 shadow-jupiter space-y-4";
-    headline.innerText = "All upcoming bills are covered till Nov 30!";
-    subtext.innerText = "Your Bajaj NACH EMI and card bill will clear safely without borrowing a single rupee.";
+    card.className = 'card card-mint stack';
+    headline.innerText = 'All upcoming bills are covered till Nov 30!';
+    subtext.innerText = 'Your Bajaj NACH EMI and card bill will clear safely without borrowing a single rupee.';
   } else {
-    pill.className = "px-3 py-1 rounded-full text-xs font-extrabold bg-amber-100 text-amber-800";
+    pill.style.background = 'var(--amber-soft)';
+    pill.style.color = 'var(--amber)';
     pill.innerText = `−₹${Math.abs(net).toLocaleString()} Short`;
-    runwayVal.className = "text-lg font-extrabold text-jupiter-coral";
+    runwayVal.style.color = 'var(--coral)';
     runwayVal.innerText = `− ₹${Math.abs(net).toLocaleString()} Short`;
-    card.className = "bg-white rounded-3xl p-5 border-2 border-jupiter-coralBorder shadow-jupiter space-y-4";
+    card.className = 'card card-coral stack';
     headline.innerText = `Your Bajaj EMI (₹6,800 on Nov 27) is short by ₹${Math.abs(net).toLocaleString()}.`;
-    subtext.innerText = "Tap one or both zero-fee actions below to cover all bills before payday:";
+    subtext.innerText = 'Tap one or both zero-fee actions below to cover all bills before payday:';
   }
 }
 
 function resolveUnsure(choice) {
   const box = document.getElementById('unsure-feedback');
-  box.classList.remove('hidden');
+  box.style.display = 'block';
   if (choice === 'safe_plan') {
-    box.innerText = "✓ Got it! Planning conservatively without the ₹2,499 Myntra refund. Switching you to the shortfall action plan...";
-    setTimeout(() => openScenario('happy'), 900);
+    box.innerText = '✓ Got it! Planning conservatively without the ₹2,499 Myntra refund. Switching you to the shortfall action plan...';
+    setTimeout(() => openScenario('happy'), 850);
   } else {
-    box.innerText = "✓ Updated! Payday anchor shifted to Dec 1 (+1 day buffer added). Protecting Dec 1 rent transfer automatically.";
+    box.innerText = '✓ Updated! Payday anchor shifted to Dec 1 (+1 day buffer added). Protecting Dec 1 rent transfer automatically.';
   }
 }
 
 function filterLedger(monthPrefix) {
-  document.querySelectorAll('.month-pill').forEach(p => {
-    p.className = "month-pill px-3 py-1 rounded-full text-xs font-bold bg-jupiter-bg text-jupiter-slate border border-jupiter-line";
-  });
+  document.querySelectorAll('.month-pill').forEach(p => p.classList.remove('active'));
   const activeTab = document.getElementById('tab-' + monthPrefix);
-  if (activeTab) {
-    activeTab.className = "month-pill px-3 py-1 rounded-full text-xs font-bold bg-jupiter-coral text-white";
-  }
+  if (activeTab) activeTab.classList.add('active');
 
   const filtered = monthPrefix === 'ALL'
     ? syntheticLedger
     : syntheticLedger.filter(t => t.date.startsWith(monthPrefix));
 
-  const list = document.getElementById('ledger-list');
-  list.innerHTML = filtered.map(t => {
-    const colorClass = t.type === 'CREDIT' ? 'text-jupiter-mint'
-      : (t.type === 'PENDING' || t.type === 'CANCELLED') ? 'text-amber-700'
-      : t.type === 'SCHEDULED' ? 'text-jupiter-coral'
-      : 'text-jupiter-ink';
+  document.getElementById('ledger-list').innerHTML = filtered.map(t => {
+    const color = t.type === 'CREDIT' ? 'var(--mint)'
+      : (t.type === 'PENDING' || t.type === 'CANCELLED') ? 'var(--amber)'
+      : t.type === 'SCHEDULED' ? 'var(--coral)'
+      : 'var(--ink)';
     const prefix = t.type === 'CREDIT' ? '+' : '−';
     return `
-      <div class="py-2.5 flex items-center justify-between gap-2 text-xs">
+      <div class="ledger-item">
         <div>
-          <p class="font-bold text-jupiter-ink">${t.desc}</p>
-          <p class="text-[11px] text-jupiter-muted">${t.date} • ${t.tag}</p>
+          <div style="font-weight:700;color:var(--ink);">${t.desc}</div>
+          <div style="font-size:11px;color:var(--muted);">${t.date} • ${t.tag}</div>
         </div>
-        <span class="font-extrabold whitespace-nowrap ${colorClass}">${prefix}₹${t.amount.toLocaleString()}</span>
+        <strong style="color:${color};white-space:nowrap;">${prefix}₹${t.amount.toLocaleString()}</strong>
       </div>
     `;
   }).join('');
 }
 
 function downloadJSON() {
-  const blob = new Blob([JSON.stringify(syntheticLedger, null, 2)], { type: "application/json" });
+  const blob = new Blob([JSON.stringify(syntheticLedger, null, 2)], { type: 'application/json' });
   const url = URL.createObjectURL(blob);
-  const a = document.createElement("a");
+  const a = document.createElement('a');
   a.href = url;
-  a.download = "jupiter_synthetic_3mo_ledger.json";
+  a.download = 'jupiter_synthetic_3mo_ledger.json';
   a.click();
 }
 
-// Start on First Page (Objective Selector)
 goHome();
 </script>
 </body>
